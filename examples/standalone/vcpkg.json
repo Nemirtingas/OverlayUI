@@ -1,0 +1,10 @@
+{
+  "name": "overlay-ui-standalone",
+  "version-string": "1.0.0",
+  "description": "A consumer of the installed OverlayUI package, configured on its own.",
+  "dependencies": [
+    "lunasvg",
+    "nlohmann-json"
+  ],
+  "builtin-baseline": "8f363bdc11359ede4bc51e5eb32a2617538049c8"
+}

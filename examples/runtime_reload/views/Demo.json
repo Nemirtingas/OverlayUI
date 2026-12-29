@@ -1,0 +1,31 @@
+{
+  "Type": "Window",
+  "Name": "Demo",
+  "Title": "Demo",
+  "ShowWhen": "Always",
+  "Closable": false,
+  "Position": [20, 230],
+  "Size": [420, 430],
+  "DataContext": "{Binding ViewModel=Demo}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      { "Type": "Text", "Class": "title", "Text": "{Binding Count, Converter=Format, ConverterParameter='Clicked {0} time(s)'}" },
+      {
+        "Type": "StackPanel",
+        "Orientation": "Horizontal",
+        "Children": [
+          { "Type": "Button", "Name": "Increment", "Text": "Increment", "Command": "{Binding Increment}" },
+          { "Type": "Button", "Class": "danger", "Text": "Reset", "Command": "{Binding Reset}", "Tooltip": "Disabled while the count is 0" }
+        ]
+      },
+      { "Type": "Separator", "Text": "Two-way bindings" },
+      { "Type": "TextBox", "Name": "NameBox", "Text": "{Binding Name, Mode=TwoWay}", "Hint": "Type, then Enter to add to the list", "SubmitCommand": "{Binding AddItem}" },
+      { "Type": "Text", "Class": "muted", "Text": "{Binding Name, Converter=Format, ConverterParameter='Hello, {0}!'}" },
+      { "Type": "Slider", "Name": "Volume", "Value": "{Binding Volume, Mode=TwoWay}", "Format": "%.2f" },
+      { "Type": "ProgressBar", "Value": "{Binding Volume}" },
+      { "Type": "Separator", "Text": "A list" },
+      { "Type": "ListBox", "Name": "Items", "Items": "{Binding Items}", "Height": 110, "ItemTemplate": { "Type": "Text", "Text": "{Binding .}" } }
+    ]
+  }
+}

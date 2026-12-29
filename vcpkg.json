@@ -1,0 +1,10 @@
+{
+  "name": "overlay-ui",
+  "version-string": "1.0.0",
+  "description": "Declarative UI library for Dear ImGui. Manifest for the standalone build (tests, examples); an embedding project provides its own.",
+  "dependencies": [
+    "lunasvg",
+    "nlohmann-json"
+  ],
+  "builtin-baseline": "8f363bdc11359ede4bc51e5eb32a2617538049c8"
+}

@@ -1,0 +1,31 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Threads)
+find_dependency(nlohmann_json CONFIG)
+find_dependency(lunasvg CONFIG)
+find_dependency(InGameOverlay CONFIG)
+
+include("${CMAKE_CURRENT_LIST_DIR}/OverlayUITargets.cmake")
+
+# overlay_ui_embed_views: the installed tool, unless the consumer gives one built for its build machine (OVERLAYUI_EMBED_VIEWS_TOOL, cross builds).
+if(NOT TARGET overlay_ui_embed_views_tool)
+  if(OVERLAYUI_EMBED_VIEWS_TOOL)
+    set(_overlay_ui_tool "${OVERLAYUI_EMBED_VIEWS_TOOL}")
+  elseif(CMAKE_HOST_WIN32)
+    set(_overlay_ui_tool "@PACKAGE_CMAKE_INSTALL_BINDIR@/overlay_ui_embed_views_tool.exe")
+  else()
+    set(_overlay_ui_tool "@PACKAGE_CMAKE_INSTALL_BINDIR@/overlay_ui_embed_views_tool")
+  endif()
+  if(EXISTS "${_overlay_ui_tool}")
+    add_executable(overlay_ui_embed_views_tool IMPORTED GLOBAL)
+    set_target_properties(overlay_ui_embed_views_tool PROPERTIES IMPORTED_LOCATION "${_overlay_ui_tool}")
+  endif()
+  unset(_overlay_ui_tool)
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/OverlayUiEmbedViews.cmake")
+
+# The diagnostics view of the library, to embed with overlay_ui_embed_views (see DiagnosticsViewModel.h).
+set(OVERLAYUI_DIAGNOSTICS_VIEW "@PACKAGE_CMAKE_INSTALL_DATADIR@/OverlayUI/views/Diagnostics.json")
+
+check_required_components(OverlayUI)

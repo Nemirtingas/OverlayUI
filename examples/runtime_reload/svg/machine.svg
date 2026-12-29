@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A generic machine: a body, a status lamp, a dial with a needle and a fan. Registered by the example as the SVG source "machine". -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="100" viewBox="0 0 160 100">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6470"/>
+      <stop offset="1" stop-color="#2c323a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .outline { stroke: #11151a; stroke-width: 2 }
+    #lamp { fill: #3c8c3c }
+  </style>
+  <rect id="body" class="outline" x="4" y="4" width="152" height="92" rx="8" fill="url(#metal)"/>
+  <circle id="lamp" class="outline" cx="28" cy="28" r="12"/>
+  <g id="dial" transform="translate(80 54)">
+    <circle class="outline" r="30" fill="#e8e8e0"/>
+    <path id="needle" d="M0 0 L26 0" stroke="#c03030" stroke-width="3" stroke-linecap="round"/>
+    <circle r="4" fill="#11151a"/>
+  </g>
+  <g id="fan" transform="translate(134 72)">
+    <circle class="outline" r="14" fill="#2c323a"/>
+    <path id="blades" d="M0 0 L0 -12 A12 12 0 0 1 10.4 -6 Z M0 0 L10.4 6 A12 12 0 0 1 -10.4 6 Z" fill="#9aa4b0"/>
+  </g>
+</svg>

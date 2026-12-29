@@ -1,0 +1,9 @@
+{
+  "*": { "Text": "#e6e6e6", "WindowBg": "#1e1f24f0", "FrameBg": "#2b2d35", "FrameRounding": 4, "WindowRounding": 6, "FramePadding": [8, 4], "ItemSpacing": [8, 6] },
+  "Button": { "Button": "#2d4f8a", "ButtonHovered": "#3a63a8", "ButtonActive": "#244070" },
+  "Button.danger": { "Button": "#8a2d2d", "ButtonHovered": "#a83a3a", "ButtonActive": "#702424" },
+  "Button.accent": { "Button": "#2d8a4f", "ButtonHovered": "#3aa863" },
+  ".title": { "Text": "#ffd479", "FontSize": 20 },
+  ".muted": { "Text": "rgba(230, 230, 230, 0.6)" },
+  "ProgressBar": { "PlotHistogram": "#3a63a8" }
+}

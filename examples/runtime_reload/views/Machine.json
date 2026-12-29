@@ -1,0 +1,37 @@
+{
+  "Type": "Window",
+  "Name": "Machine",
+  "Title": "SVG bindings",
+  "ShowWhen": "Always",
+  "Closable": false,
+  "Position": [460, 20],
+  "Size": [480, 740],
+  "DataContext": "{Binding ViewModel=Machine}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      { "Type": "Text", "Class": "muted", "Text": "Two instances of the SVG source \"machine\"; only the second one is bound. Resize the window." },
+      { "Type": "TextBox", "Name": "LampColor", "Text": "{Binding LampColor, Mode=TwoWay}", "Hint": "Lamp color (#rrggbbaa), empty: the document's" },
+      { "Type": "CheckBox", "Name": "LampOn", "Text": "Lamp visible", "IsChecked": "{Binding LampOn, Mode=TwoWay}" },
+      { "Type": "Slider", "Name": "Needle", "Value": "{Binding Needle, Mode=TwoWay}", "Minimum": -180, "Maximum": 0, "Format": "needle %.0f deg" },
+      { "Type": "CheckBox", "Name": "FanOn", "Text": "Fan running", "IsChecked": "{Binding FanOn, Mode=TwoWay}" },
+      { "Type": "Separator", "Text": "Fixed width (the height follows the aspect ratio)" },
+      { "Type": "Slider", "Name": "Size", "Value": "{Binding Size, Mode=TwoWay}", "Minimum": 40, "Maximum": 400, "Format": "width %.0f px" },
+      { "Type": "Svg", "Name": "Plain", "Source": "machine", "Width": "{Binding Size}", "Tooltip": "Width bound to the slider, no override" },
+      { "Type": "Separator", "Text": "Fills the rest of the window (fitted, centered)" },
+      {
+        "Type": "Svg",
+        "Name": "Bound",
+        "Source": "machine",
+        "Width": -1,
+        "Height": -1,
+        "Tooltip": "Fills the window; overrides bound to the Machine ViewModel",
+        "Elements": [
+          { "Type": "SvgElement", "Id": "lamp", "Fill": "{Binding LampColor}", "Visible": "{Binding LampOn}" },
+          { "Type": "SvgElement", "Id": "needle", "Rotate": "{Binding Needle}" },
+          { "Type": "SvgElement", "Id": "blades", "Rotate": "{Binding Fan}" }
+        ]
+      }
+    ]
+  }
+}

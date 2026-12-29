@@ -1,0 +1,10 @@
+{
+  "Type": "Window", "Name": "Diagnostics", "Title": "UI diagnostics",
+  "DataContext": "{Binding ViewModel=Diagnostics}",
+  "Content": {"Type": "StackPanel", "Children": [
+    {"Type": "Text", "Text": "Overlay diagnostics"},
+    {"Type": "Text", "Text": "{Binding ViewCount}"},
+    {"Type": "Text", "Text": "{Binding ErrorCount}"},
+    {"Type": "Text", "Text": "{Binding LastError}"}
+  ]}
+}

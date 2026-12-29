@@ -1,0 +1,3 @@
+[submodule "deps/ingame_overlay"]
+	path = deps/ingame_overlay
+	url = https://github.com/Nemirtingas/ingame_overlay.git

@@ -1,0 +1,14 @@
+{
+  "Type": "Window",
+  "Name": "Counter",
+  "Title": "Compteur écrit en français — 計数",
+  "ShowWhen": "Always",
+  "DataContext": "{Binding ViewModel=Main}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      { "Type": "Text", "Name": "Label", "Text": "Count" },
+      { "Type": "Text", "Name": "Value", "Text": "{Binding Count}" }
+    ]
+  }
+}

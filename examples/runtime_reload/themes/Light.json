@@ -1,0 +1,23 @@
+{
+  "*": {
+    "Text": "#1b1b1b", "TextDisabled": "#8c8c8c", "TextSelectedBg": "#4296fa59", "InputTextCursor": "#1b1b1b",
+    "WindowBg": "#f4f4f2f5", "ChildBg": "transparent", "PopupBg": "#fffffffa", "Border": "#b0b0b0", "BorderShadow": "transparent",
+    "TitleBg": "#d8d8d4", "TitleBgActive": "#c4c8d4", "TitleBgCollapsed": "#e6e6e2", "MenuBarBg": "#dbdbdb",
+    "FrameBg": "#ffffff", "FrameBgHovered": "#e3ecf9", "FrameBgActive": "#c9daf3",
+    "Header": "#4296fa4d", "HeaderHovered": "#4296facc", "HeaderActive": "#4296fa",
+    "ScrollbarBg": "#f0f0f0", "ScrollbarGrab": "#c4c4c4", "ScrollbarGrabHovered": "#a8a8a8", "ScrollbarGrabActive": "#8c8c8c",
+    "CheckMark": "#2d4f8a", "SliderGrab": "#5b86c8", "SliderGrabActive": "#2d4f8a",
+    "Separator": "#b0b0b0", "SeparatorHovered": "#5b86c8", "SeparatorActive": "#2d4f8a",
+    "ResizeGrip": "#5b86c833", "ResizeGripHovered": "#5b86c8aa", "ResizeGripActive": "#2d4f8a",
+    "Tab": "#dfe6f3", "TabHovered": "#c7d4ec", "TabSelected": "#aebfe2",
+    "PlotHistogram": "#5b86c8", "PlotHistogramHovered": "#2d4f8a",
+    "TableHeaderBg": "#d8dde8", "TableBorderStrong": "#a0a8b8", "TableBorderLight": "#c8ccd4",
+    "NavCursor": "#2d4f8a", "ModalWindowDimBg": "#33333359",
+    "FrameBorderSize": 1, "FrameRounding": 2, "WindowRounding": 2, "PopupRounding": 2, "FramePadding": [6, 3]
+  },
+  "Button": { "Button": "#dfe6f3", "ButtonHovered": "#c7d4ec", "ButtonActive": "#aebfe2" },
+  "Button.danger": { "Button": "#f3dfdf", "ButtonHovered": "#ecc7c7", "ButtonActive": "#e2aeae", "Text": "#8a1f1f" },
+  ".title": { "Text": "#2d4f8a", "FontSize": 20 },
+  ".muted": { "Text": "rgba(27, 27, 27, 0.55)" },
+  "#Increment": { "Button": "#2d4f8a", "ButtonHovered": "#3a63a8", "ButtonActive": "#244070", "Text": "#ffffff" }
+}

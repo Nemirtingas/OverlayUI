@@ -1,0 +1,15 @@
+{
+  "Type": "Window",
+  "Name": "Counter",
+  "Title": "Counter",
+  "ShowWhen": "Always",
+  "DataContext": "{Binding ViewModel=Counter}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      { "Type": "Text", "Name": "Label", "Text": "Embedded" },
+      { "Type": "Text", "Name": "Value", "Text": "{Binding Count, Converter=ToString}" },
+      { "Type": "TextBox", "Name": "Edit", "Text": "{Binding Note, Mode=TwoWay}" }
+    ]
+  }
+}

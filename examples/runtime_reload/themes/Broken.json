@@ -1,0 +1,5 @@
+{
+  "*": { "Text": "#12345", "FrameRounding": -3 },
+  "Button:hover": { "Button": "#ffffff" },
+  "Text": { "NoSuchStyle": 1 }
+}

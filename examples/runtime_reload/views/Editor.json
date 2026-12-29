@@ -1,0 +1,37 @@
+{
+  "Type": "Window",
+  "Name": "Editor",
+  "Title": "View editor",
+  "ShowWhen": "Always",
+  "Closable": false,
+  "Position": [460, 270],
+  "Size": [780, 500],
+  "DataContext": "{Binding ViewModel=Editor}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      {
+        "Type": "Grid",
+        "Columns": "Auto, 160, *",
+        "Children": [
+          { "Type": "Text", "Text": "View" },
+          { "Type": "TextBox", "Name": "ViewId", "Text": "{Binding ViewId, Mode=TwoWay}" },
+          { "Type": "Text", "Class": "muted", "Text": "{Binding ActiveLayer, Converter=Format, ConverterParameter='displayed layer: {0}'}" }
+        ]
+      },
+      {
+        "Type": "StackPanel",
+        "Orientation": "Horizontal",
+        "Children": [
+          { "Type": "Button", "Text": "Load", "Command": "{Binding Load}", "Tooltip": "The document of the displayed layer" },
+          { "Type": "Button", "Text": "Apply", "Class": "accent", "Command": "{Binding Apply}", "Tooltip": "Replaces the view (Runtime layer)" },
+          { "Type": "Button", "Text": "Revert", "Command": "{Binding Revert}", "Tooltip": "Removes the Runtime layer" },
+          { "Type": "Button", "Text": "Save to disk", "Command": "{Binding SaveToDisk}", "Tooltip": "Writes <View>.json to the watched folder (Disk layer)" },
+          { "Type": "Button", "Text": "Remove from disk", "Command": "{Binding RemoveFromDisk}" }
+        ]
+      },
+      { "Type": "MultilineTextBox", "Name": "Source", "Text": "{Binding Source, Mode=TwoWay}", "Height": 270, "WordWrap": false, "Width": -1 },
+      { "Type": "ScrollViewer", "Height": 100, "Border": true, "Content": { "Type": "Text", "Wrap": true, "Text": "{Binding Status}" } }
+    ]
+  }
+}

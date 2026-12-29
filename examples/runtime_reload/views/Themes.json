@@ -1,0 +1,27 @@
+{
+  "Type": "Window",
+  "Name": "Themes",
+  "Title": "Themes",
+  "ShowWhen": "Always",
+  "Closable": false,
+  "Position": [460, 20],
+  "Size": [380, 230],
+  "DataContext": "{Binding ViewModel=Themes}",
+  "Content": {
+    "Type": "StackPanel",
+    "Children": [
+      { "Type": "Text", "Wrap": true, "Text": "A theme is a style sheet of the themes folder, made the global sheet of the host: the views are not reloaded." },
+      { "Type": "ComboBox", "Name": "Theme", "Items": "{Binding Names}", "SelectedItem": "{Binding Selected, Mode=TwoWay}" },
+      {
+        "Type": "StackPanel",
+        "Orientation": "Horizontal",
+        "Children": [
+          { "Type": "Button", "Text": "Apply", "Command": "{Binding Apply}", "Tooltip": "Reads the file again: edit a theme, then Apply" },
+          { "Type": "Button", "Text": "Rescan folder", "Command": "{Binding Rescan}" },
+          { "Type": "Button", "Text": "ImGui style", "Command": "{Binding Clear}" }
+        ]
+      },
+      { "Type": "Text", "Class": "muted", "Wrap": true, "Text": "{Binding Status}" }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "*": {"Text": "#9cf6ff", "WindowBg": "#0b0221f2", "Border": "#ff2bd6", "WindowBorderSize": 2, "FrameBg": "#1a0b3d", "FrameRounding": 10, "GrabRounding": 10, "ItemSpacing": [10, 8], "PopupBg": "#120530f8", "Header": "#ff2bd666", "HeaderHovered": "#ff2bd6aa", "HeaderActive": "#ff2bd6", "FrameBgHovered": "#2a1460", "FrameBgActive": "#3a1c80"},
+  "Button": {"Button": "#ff2bd6", "ButtonHovered": "#ff6be4", "Text": "#0b0221"},
+  ".title": {"Text": "#fff35c", "FontSize": 24},
+  "Slider": {"SliderGrab": "#fff35c", "SliderGrabActive": "#ffffff"},
+  ".muted": {"Opacity": 0.6}
+}

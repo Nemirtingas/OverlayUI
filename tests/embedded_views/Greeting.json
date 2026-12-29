@@ -1,0 +1,12 @@
+{
+  "Type": "Window",
+  "Name": "Greeting",
+  "Title": "Greeting",
+  "ShowWhen": "Always",
+  "DataContext": "{Binding ViewModel=Main}",
+  "Content": {
+    "Type": "Text",
+    "Name": "Message",
+    "Text": "{Binding Message}"
+  }
+}
